@@ -1,0 +1,6 @@
+*.frm
+*.ibd
+vendor/
+uploads/
+*.rar
+*.log
