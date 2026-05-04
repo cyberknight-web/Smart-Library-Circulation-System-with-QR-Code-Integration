@@ -137,6 +137,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     class="form-control"
                     id="username"
                     name="username"
+                    placeholder="Enter your username"
+                    title="Enter your username"
                     required
                     autofocus
                 >
@@ -149,6 +151,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         class="form-control"
                         id="password"
                         name="password"
+                        placeholder="Enter your password"
+                        title="Enter your password"
                         required
                     >
                     <button type="button" class="password-toggle" id="toggle-password" aria-label="Show password">
